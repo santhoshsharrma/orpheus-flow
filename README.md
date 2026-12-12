@@ -377,8 +377,6 @@ Browser storage keys:
 npm test
 ```
 
-The suite runs on Vitest with jsdom and Testing Library. The current test is a routing smoke test that checks `/` resolves to a real route instead of the not-found fallback. Good next tests: the `ERROR_MARKER` stream handling in `polishText`, SSE parsing in `transcribeAudio`, and Zod validation in `/api/polish`.
-
 ## Deployment
 
 The build is configured through `@lovable.dev/vite-tanstack-config`, which wires Nitro to a **Cloudflare** target by default.
