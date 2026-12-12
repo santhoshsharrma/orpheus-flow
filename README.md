@@ -212,7 +212,7 @@ sequenceDiagram
 ### Install and run
 
 ```bash
-git clone https://github.com/santhoshsharrma/<orpheus-flow>.git
+git clone https://github.com/santhoshsharrma/orpheus-flow.git
 cd orpheus-flow
 
 # with npm
